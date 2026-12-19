@@ -1,0 +1,28 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+.playwright-cli/
+
+# Packet captures & traffic dumps
+*.pcap
+*.pcapng
+*.cap
+*.etl
+captures/
+exports/
+
+# Local databases, logs & secrets
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.crt
+config.local.*
+

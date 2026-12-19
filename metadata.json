@@ -1,0 +1,6 @@
+{
+  "name": "DPI Analyzer",
+  "description": "Local-first Deep Packet Inspection analyzer for passive multi-layer frame dissection, flow reconstruction, anomaly detection, and privacy-safe exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
